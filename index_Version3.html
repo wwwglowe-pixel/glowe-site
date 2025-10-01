@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Glowe – Skincare & Wellness</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #fdfdfd;
+      color: #333;
+    }
+    header {
+      background: linear-gradient(135deg, #89f7fe, #66a6ff);
+      color: white;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+    header h1 {
+      font-size: 2.5rem;
+      margin: 0;
+    }
+    header p {
+      margin: 0.5rem 0 0;
+    }
+    .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+      padding: 2rem;
+    }
+    .product-card {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .product-card img {
+      width: 100%;
+      height: 260px;
+      object-fit: cover;
+    }
+    .product-info {
+      padding: 1rem;
+      flex-grow: 1;
+    }
+    .product-info h3 {
+      font-size: 1.2rem;
+      margin: 0 0 0.5rem;
+    }
+    .product-info p {
+      font-size: 0.9rem;
+      margin: 0 0 1rem;
+      color: #555;
+    }
+    .shop-button {
+      display: inline-block;
+      background: #66a6ff;
+      color: white;
+      text-align: center;
+      padding: 0.75rem 1rem;
+      margin: 0 1rem 1rem;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background 0.3s ease;
+    }
+    .shop-button:hover {
+      background: #548ae5;
+    }
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      background: #f1f1f1;
+      font-size: 0.9rem;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Glowe</h1>
+    <p>Premium Skincare & Wellness Products</p>
+  </header>
+
+  <main class="container">
+    <!-- Product 1 -->
+    <div class="product-card">
+      <img src="https://glowestores.myshopify.com/cdn/shop/files/S16e1620021fe49cb8fe5ce1bedf0bd4dH.webp?v=1758988319&width=832" alt="CeraVe Cleanser">
+      <div class="product-info">
+        <h3>CeraVe Hydrating Facial Cleanser</h3>
+        <p>Gently cleanses & restores moisture barrier. With Hyaluronic Acid, Ceramides, & Glycerin.</p>
+      </div>
+      <a href="https://glowestores.myshopify.com/products/cerave-hydrating-facial-cleanser-moisturizing-face-wash-for-dry-skin-hyaluronic-acid-ceramides-glycerin-hydrating-clea" class="shop-button" target="_blank">Shop Now</a>
+    </div>
+
+    <!-- Product 2 -->
+    <div class="product-card">
+      <img src="https://glowestores.myshopify.com/cdn/shop/files/Sbec73daf89c848e88b58f573d91842fbV.webp?v=1758988324&width=832" alt="Anua Heartleaf Cleanser">
+      <div class="product-info">
+        <h3>Anua Heartleaf Pore Control Foaming Cleanser</h3>
+        <p>Deep cleans pores, removes dead skin, & controls oil. Soothes sensitive skin.</p>
+      </div>
+      <a href="https://glowestores.myshopify.com/products/new-anua-heartleaf-77-soothing-toner-daily-relief-lotion-niacinamide-whitening-serum-soothing-ampoule-vitamin-c-blemish-serum" class="shop-button" target="_blank">Shop Now</a>
+    </div>
+
+    <!-- Product 3 -->
+    <div class="product-card">
+      <img src="https://glowestores.myshopify.com/cdn/shop/files/Sd73c24982e6b47d7a59c421e9417ba71R.webp?v=1758934849&width=832" alt="Creatine Capsules">
+      <div class="product-info">
+        <h3>Creatine Monohydrate Capsules</h3>
+        <p>Boosts energy, supports muscle growth, & enhances recovery. 120 fast-absorbing capsules.</p>
+      </div>
+      <a href="https://glowestores.myshopify.com/products/creatine-monohydrate-build-muscle-improve-athletic-performance-improve-energy-endurance-and-promote-recovery-120-capsules" class="shop-button" target="_blank">Shop Now</a>
+    </div>
+
+    <!-- Product 4 -->
+    <div class="product-card">
+      <img src="https://glowestores.myshopify.com/cdn/shop/files/Sd04498480d664808915483a34045bbf8O.webp?v=1758934850&width=832" alt="Retinol Serum">
+      <div class="product-info">
+        <h3>REAROYA Retinol Face Serum</h3>
+        <p>Anti-aging formula with Retinol & Hyaluronic Acid. Reduces fine lines & brightens skin.</p>
+      </div>
+      <a href="https://glowestores.myshopify.com/products/retinol-aging-removes-wrinkles-serum-pore-shrinking-serum-whitening-moisturizing-serum-pigment-spots-remove-face-firming-oil" class="shop-button" target="_blank">Shop Now</a>
+    </div>
+
+    <!-- Product 5 -->
+    <div class="product-card">
+      <img src="https://glowestores.myshopify.com/cdn/shop/files/S5852e60f084c43ea9485857508799592A.webp?v=1758988323&width=832" alt="Cleansing Oil">
+      <div class="product-info">
+        <h3>Anua Heartleaf Cleansing Oil</h3>
+        <p>Lightweight oil cleanser removes makeup, sunscreen & impurities while soothing skin.</p>
+      </div>
+      <a href="https://glowestores.myshopify.com/products/anua-cleansing-oil-200ml-makeup-remover-skin-care-makeup-deep-cleanser-makeup-remover-cleansing-clog-pores" class="shop-button" target="_blank">Shop Now</a>
+    </div>
+
+    <!-- Product 6 -->
+    <div class="product-card">
+      <img src="https://glowestores.myshopify.com/cdn/shop/files/Sf3bab045fe8841dba2e1a5a6e32126447.webp?v=1758934849&width=832" alt="Creatine Gummies">
+      <div class="product-info">
+        <h3>Creatine Monohydrate Gummies</h3>
+        <p>Delicious gummies to support muscle growth, strength, and endurance. Take 2 daily.</p>
+      </div>
+      <a href="https://glowestores.myshopify.com/products/creatine-monohydrate-gummies-boost-energy-build-muscle-mass-and-improve-athletic-performance" class="shop-button" target="_blank">Shop Now</a>
+    </div>
+
+    <!-- Product 7 -->
+    <div class="product-card">
+      <img src="https://glowestores.myshopify.com/cdn/shop/files/Sf7b7ea92b745481d9f01ae7dc86420a9X.webp?v=1758934850&width=832" alt="Retinol Cream & Serum">
+      <div class="product-info">
+        <h3>Retinol Cream & Serum Set</h3>
+        <p>Moisturizes, smoothes wrinkles, and boosts skin elasticity. Daily care combo set.</p>
+      </div>
+      <a href="https://glowestores.myshopify.com/products/retinol-cream-serum-combo-set-locks-in-moisture-repairs-skin-smoothes-wrinkles-increases-elasticity-for-younger-healthier-skin" class="shop-button" target="_blank">Shop Now</a>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 Glowe. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
